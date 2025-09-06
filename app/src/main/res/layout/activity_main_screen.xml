@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#5A96E3"
+    android:orientation="vertical"
+    android:layout_gravity="center"
+    tools:context=".screen.MainScreen"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/tvInstructions"
+        android:layout_width="391dp"
+        android:layout_height="122dp"
+        android:layout_marginBottom="30dp"
+        android:gravity="center_horizontal"
+        android:padding="10dp"
+        android:text="Record, transcribe, analyze, and export interview data seamlessly. Choose your action below."
+        android:textAlignment="center"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:textStyle="italic" />
+    <Button
+        android:id="@+id/btnStrtnew"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="START NEW INTERVIEW"
+        >
+
+    </Button>
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/btnviewsavd"
+        android:text="VIEW SAVED INTERVIEW">
+    </Button>
+
+    <Button
+        android:id="@+id/btnAnalyisdata"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ANALYSE DATA">
+    </Button>
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/Exportdata"
+        android:text="EXPORT DATA">
+    </Button>
+
+
+
+</LinearLayout>
